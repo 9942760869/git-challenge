@@ -1,0 +1,22 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.header input {
+    width: 300px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.admin-profile h4 {
+    margin: 0;
+}
+
+.admin-profile p {
+    margin: 0;
+    color: gray;
+}
